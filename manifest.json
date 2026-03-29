@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Scholar Link Extractor",
+  "version": "1.0.0",
+  "description": "Search Google Scholar by keyword and extract paper links, titles, authors and citations.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite", "tabs"],
+  "host_permissions": ["https://scholar.google.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Scholar Link Extractor"
+  },
+  "icons": {
+    "16":  "icons/icon16.png",
+    "48":  "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
